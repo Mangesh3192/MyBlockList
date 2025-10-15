@@ -1,0 +1,4 @@
+googleads.g.doubleclick.net
+pagead2.googlesyndication.com
+ad.doubleclick.net
+youtubeads.googlevideo.com
